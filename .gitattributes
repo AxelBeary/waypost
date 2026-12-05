@@ -1,0 +1,4 @@
+# 统一用 LF（Python/文档跨平台一致；Windows 检出不影响运行）
+* text=auto eol=lf
+*.png binary
+*.jpg binary

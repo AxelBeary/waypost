@@ -1,0 +1,20 @@
+{
+  "_comment": "测试夹具配置：run-tests.py 用 COMMS_CONFIG 指向本文件，使测试不依赖部署配置。",
+  "machine_id": "node-a",
+  "self_addresses": [
+    "node-a"
+  ],
+  "peer_ids": [
+    "node-b"
+  ],
+  "peer_device_ids": {},
+  "inbox_dir": "C:\\sandbox\\inbox",
+  "tools_dir": "C:\\sandbox\\tools",
+  "hermes_profile": "test",
+  "verdict_prefix": "node-a-verdict",
+  "mutex_name": "CommsSentinel_UNITTEST",
+  "session_main": "comms-inbox",
+  "session_backup": "comms-inbox-hd",
+  "digest_name": "digest.md",
+  "reply_prefix": "node-a-to-"
+}

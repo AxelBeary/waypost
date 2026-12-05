@@ -1,0 +1,17 @@
+2026-09-14 09:00:00 Waking Hermes for 1 file(s) [batch=20260914-090000] target=comms-inbox: z-early.md
+2026-09-14 09:00:00 ROUTE: z-early.md requested 'comms-inbox' → accepted
+2026-09-14 09:01:10 Batch done: exit= seconds=40 timedOut=False session=comms-inbox@20260914-090000 requested=comms-inbox hops=1 hopSessions=1:comms-inbox=ran aiRan=True fallback=False verdictVia=verdict | z-early.md=done
+2026-09-14 10:00:00 Waking Hermes for 1 file(s) [batch=20260914-100000] target=comms-inbox: a-to-b-one.md
+2026-09-14 10:00:00 ROUTE: a-to-b-one.md requested 'comms-inbox' → accepted
+2026-09-14 10:00:00 FROM: a-to-b-one.md from-session 'comms-inbox'
+2026-09-14 10:01:48 Batch done: exit= seconds=108 timedOut=False session=comms-inbox@20260914-100000 requested=comms-inbox hops=1 hopSessions=1:comms-inbox=ran aiRan=True fallback=False verdictVia=verdict | a-to-b-one.md=done
+2026-09-14 10:02:10 dup-content: a-to-b-one.md (sha8=9049a8a6) → archive (dup); no wake
+2026-09-14 10:05:00 Waking Hermes for 2 file(s) [batch=20260914-100500] target=comms-inbox: e-to-b-bad-target.md, f-to-b-prefix.md
+2026-09-14 10:05:00 ROUTE: e-to-b-bad-target.md requested 'comms-user-1' invalid(never-external) → default
+2026-09-14 10:05:00 ROUTE: f-to-b-prefix.md requested 'plain-fake' invalid(prefix-violation) → default
+2026-09-14 10:05:00 FROM: e-to-b-bad-target.md from-session 'comms-inbox'
+2026-09-14 10:06:30 Batch done: exit= seconds=61 timedOut=False session=comms-inbox@20260914-100500 requested=comms-user-1 hops=1 hopSessions=1:comms-inbox=ran aiRan=True fallback=False verdictVia=verdict | e-to-b-bad-target.md=done f-to-b-prefix.md=skip
+2026-09-14 10:06:50 DEAD LETTER: k-to-b-dead.md (attempts=3)
+2026-09-14 10:07:30 WARN: hourly wake budget reached; deferring 1 file(s) (v5.2: state-change log; repeats suppressed)
+2026-09-14 10:12:00 Waking Hermes for 1 file(s) [batch=20260914-101200] target=comms-inbox: i-to-b-norc.md
+2026-09-14 10:12:55 Batch done: exit= seconds=57 timedOut=False session=comms-inbox@20260914-101200 requested= hops=1 hopSessions=1:comms-inbox=ran aiRan=True fallback=False verdictVia=verdict | i-to-b-norc.md=skip

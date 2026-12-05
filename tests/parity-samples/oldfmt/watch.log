@@ -1,0 +1,3 @@
+2026-09-14 11:00:00 Waking Hermes for 1 file(s) [batch=20260914-110000] target=comms-inbox: a-to-b-one.md
+2026-09-14 11:00:00 ROUTE: a-to-b-one.md requested 'comms-inbox' → accepted
+2026-09-14 11:01:04 Batch done: exit=0 seconds=64 timedOut=False session=comms-inbox@20260914-110000 requested=comms-inbox hops=1 hopSessions=1:comms-inbox=ran aiRan=True fallback=False verdictVia=verdict | a-to-b-one.md=done

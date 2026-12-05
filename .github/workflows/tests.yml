@@ -1,0 +1,38 @@
+name: Offline tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      # Windows 运行器默认控制台代码页不是 UTF-8；测试输出含中文，
+      # 不设这两项会在 print 与子进程读取处触发 UnicodeEncode/DecodeError。
+      PYTHONUTF8: '1'
+      PYTHONIOENCODING: 'utf-8'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Ensure OpenSSL (Ed25519 test prerequisites)
+        shell: pwsh
+        run: |
+          if (-not (Get-Command openssl -ErrorAction SilentlyContinue)) {
+            foreach ($p in @('C:\Program Files\OpenSSL-Win64\bin', 'C:\Program Files\OpenSSL\bin')) {
+              if (Test-Path (Join-Path $p 'openssl.exe')) {
+                Add-Content -Path $env:GITHUB_PATH -Value $p
+                break
+              }
+            }
+          }
+          openssl version
+      - name: Run offline test matrix
+        run: python tests/run-tests.py

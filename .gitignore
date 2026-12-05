@@ -1,0 +1,47 @@
+# ---- 本机部署配置（绝不入库；只提交 config.example.json）----
+config.json
+config.json.bak
+
+# ---- 运行时产物（哨兵在自己与信箱目录里写的东西）----
+watch.log*
+runs.jsonl*
+watchdog.log*
+watch-state.json*
+verdicts/
+dead-letter/
+PAUSE
+STOP
+current-prompt.txt
+last-run.out
+last-run.err
+*.pid
+
+# ---- 影子与对照产物（本机工具运行时生成）----
+shadow/
+parity/
+tests/sandbox/
+tests/_out/
+review-verify/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Local Windows permission-repair backups
+.acl-recovery/
+
+# 测试夹具必须随仓分发：parity 样本的运行时产物不能被上面的通配排除
+!tests/parity-samples/*/runs.jsonl
+!tests/parity-samples/*/watch.log

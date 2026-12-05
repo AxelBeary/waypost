@@ -1,0 +1,23 @@
+{
+  "_comment": "机器相关值模板。**必填项（无缺省；留空或仍为 CHANGE_ME 类占位都会拒绝启动）**：machine_id / self_addresses / peer_ids / inbox_dir / tools_dir / mutex_name / digest_name。可选/可派生：hermes_exe（空=用 PATH）/ hermes_profile（空=不加 -p）/ verdict_prefix（缺省=<machine_id>-verdict）/ syncthing_exe / syncthing_home / session_main / session_backup / reply_prefix（缺省=<machine_id>-to-）/ version（缺省=<IMPL_VERSION>-py-<machine_id>）/ idle_sleep / safety_poll_sec / pythonw / default_impl。本文件不含任何真实凭据，也不要往里写凭据。",
+  "machine_id": "",
+  "self_addresses": [],
+  "peer_ids": [],
+  "peer_device_ids": {},
+  "inbox_dir": "",
+  "tools_dir": "",
+  "hermes_exe": "",
+  "hermes_profile": "",
+  "verdict_prefix": "",
+  "mutex_name": "",
+  "syncthing_exe": "",
+  "syncthing_home": "",
+  "session_main": "comms-inbox",
+  "session_backup": "comms-inbox-hd",
+  "digest_name": "",
+  "reply_prefix": "",
+  "pythonw": "",
+  "version": "",
+  "idle_sleep": 10,
+  "safety_poll_sec": 60
+}
